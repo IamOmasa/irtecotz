@@ -27,4 +27,7 @@ export default defineConfig([
   ...pluginOxlint.buildFromOxlintConfigFile('.oxlintrc.json'),
 
   skipFormatting,
+
+  { rules: { 'vue/multi-word-component-names': 'off' } },
+  { files: ['scripts/**', '*.config.js'], languageOptions: { globals: globals.node } },
 ])
