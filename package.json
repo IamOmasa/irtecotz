@@ -1,12 +1,14 @@
 {
-  "name": "irteco-spa",
-  "version": "0.0.0",
+  "name": "irteco-website",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "content": "node scripts/fetch-content.mjs",
+    "dev": "npm run content && vite",
+    "build": "npm run content && vite-ssg build",
     "preview": "vite preview",
+    "setup:contentful": "node scripts/setup-contentful.mjs",
     "lint": "run-s lint:*",
     "lint:oxlint": "oxlint . --fix",
     "lint:eslint": "eslint . --fix --cache",
@@ -14,10 +16,8 @@
   },
   "dependencies": {
     "@contentful/rich-text-html-renderer": "^17.1.6",
-    "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.8",
-    "bootstrap-icons": "^1.13.1",
-    "contentful": "^11.10.6",
+    "@fontsource/alegreya-sans": "^6.0.2",
+    "@unhead/vue": "^3.5.5",
     "vue": "^3.5.29",
     "vue-router": "^4.6.4"
   },
@@ -33,7 +33,7 @@
     "oxlint": "~1.50.0",
     "prettier": "3.8.1",
     "vite": "^7.3.1",
-    "vite-plugin-vue-devtools": "^8.0.6"
+    "vite-ssg": "^29.1.0"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

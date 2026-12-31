@@ -1,10 +1,15 @@
-
-import { createApp } from 'vue'
+import { ViteSSG } from 'vite-ssg'
+import { createMemoryHistory } from 'vue-router'
 import App from './App.vue'
-import router from './router'
-import 'bootstrap/dist/css/bootstrap.min.css'
-import 'bootstrap-icons/font/bootstrap-icons.css'
-import 'bootstrap/dist/js/bootstrap.bundle.min'
-import './assets/styles/main.css'
+import routes from './routes'
+import '@fontsource/alegreya-sans/latin-400.css'
+import '@fontsource/alegreya-sans/latin-500.css'
+import '@fontsource/alegreya-sans/latin-700.css'
+import '@fontsource/alegreya-sans/latin-800.css'
+import './style.css'
 
-createApp(App).use(router).mount('#app')
+export const createApp = ViteSSG(App, {
+  routes,
+  ...(import.meta.env.VITE_PREVIEW ? { history: createMemoryHistory() } : {}),
+  scrollBehavior: (to, from, saved) => saved || (to.hash ? { el: to.hash } : { top: 0 }),
+})

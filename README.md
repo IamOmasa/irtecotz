@@ -1,44 +1,36 @@
-# irteco-spa
+# IRTECO website
 
-This template should help get you started developing with Vue 3 in Vite.
+Vue 3 site for the Irrigation Training and Economic Empowerment Organization. Every page is built as finished HTML, and the content comes from Contentful.
 
-## Recommended IDE Setup
+**Changing text, photos, projects or news? You do not need this repository.** See [EDITING.md](EDITING.md).
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Run it on your computer
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+cp .env.example .env   # add the Contentful space ID and delivery token
 npm run dev
 ```
 
-### Compile and Minify for Production
+`npm run build` makes the finished site in `dist/`.
 
-```sh
-npm run build
-```
+## First-time setup
 
-### Lint with [ESLint](https://eslint.org/)
+1. **Contentful forms.** In Contentful, create a personal access token (a management token) and put it in `.env` as `CONTENTFUL_MANAGEMENT_TOKEN`. Run `npm run setup:contentful`. It adds the missing forms, text and photos and never changes entries you already have. Delete the token afterwards.
+2. **Netlify variables.** Keep `VITE_CONTENTFUL_SPACE_ID` and `VITE_CONTENTFUL_ACCESS_TOKEN` as they are now.
+3. **Publish button.** In Netlify create a build hook, then in Contentful add a webhook that calls it when entries or assets are published, unpublished or deleted. After that, pressing Publish updates the site by itself.
+4. **Contact form.** In Netlify turn on form detection, redeploy, and add an email notification for the form called `contact`.
+5. **Domain.** Keep `irtecotz.org` as the primary domain in Netlify. Page addresses and the sitemap follow it. To use another, set `SITE_URL`.
 
-```sh
-npm run lint
-```
+## Where things are
+
+| Folder | What it holds |
+| --- | --- |
+| `content/site.json` | Starting text, used for any section that has nothing published in Contentful |
+| `scripts/fetch-content.mjs` | Gets the content from Contentful before each build |
+| `scripts/setup-contentful.mjs` | Creates the Contentful forms |
+| `src/views` | One file per page |
+| `src/components` | Shared parts: header, footer, lists |
+| `src/style.css` | All colours, type and layout. Colours are at the top |
+
+If Contentful cannot be reached, the build stops and Netlify keeps the last good version online.

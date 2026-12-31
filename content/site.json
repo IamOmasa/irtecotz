@@ -1,0 +1,228 @@
+{
+  "siteSettings": {
+    "name": "IRTECO",
+    "fullName": "Irrigation Training and Economic Empowerment Organization",
+    "heroTitle": "Water, soil and skills for Tanzania’s small-scale farmers",
+    "heroText": "IRTECO is a registered national NGO based in Morogoro. We train farmer groups to manage water together, restore their soil and earn more from what they grow.",
+    "heroPhoto": { "photo": "classroom-training", "alt": "Farmers seated at school desks watch an IRTECO trainer present notes pinned to a blackboard" },
+    "intro": "Since 2000 we have worked with self-organised groups of women and men, formal and informal, who want to run their own water and farming projects and keep them going.",
+    "mission": "Improve the standard of living of small-scale farmers’ groups in rural and urban areas by delivering Integrated Water Resource Management innovations and equitable services in Tanzania.",
+    "vision": "A strong organization working for people-centred and equitable access to natural resources, so that communities are food secure and represented in the local and international forums that affect them.",
+    "aim": "Reduce poverty by mobilizing communities and building their capacity in water resource management and economic empowerment.",
+    "registration": "Registered national NGO, No. 1653",
+    "founded": 2000,
+    "phone": "+255 754 583 242",
+    "phone2": "+255 787 583 242",
+    "whatsapp": "+255 754 583 242",
+    "email": "irtecotz@yahoo.com",
+    "address": "Mtoni Street, Block X, Plot 61, P.O. Box 6603, Morogoro, Tanzania",
+    "branches": "Moshi (Kilimanjaro) and Arusha",
+    "officeHours": "Monday to Friday, 8:00 to 17:00",
+    "facebook": "",
+    "linkedin": "",
+    "x": "",
+    "instagram": ""
+  },
+  "currentFocus": {
+    "title": "Restoring community ecosystems and endangered species",
+    "period": "2026",
+    "summary": "In five selected areas of Tanzania, we are helping communities bring back the plants, animals and water sources their farms depend on.",
+    "objectives": [
+      "Teach community-based conservation skills in Kongwa District",
+      "Bring integrated water management into farming and conservation",
+      "Close the gaps in integrated pest management with a practical plan",
+      "Strengthen the Social Contract on Water: shared rules and values for using water",
+      "Rebuild self-sustaining species and restore healthy ecosystems"
+    ],
+    "photo": { "photo": "tree-nursery", "alt": "Rows of young seedlings growing in black pots in a tree nursery" }
+  },
+  "programme": [
+    {
+      "title": "Water management",
+      "slug": "water-management",
+      "summary": "Groups learn to share, store and look after water so there is enough for homes, crops and livestock.",
+      "photo": { "photo": "storage-pond", "alt": "An earth-walled storage pond full of water, with community members standing on the far bank" },
+      "activities": [
+        "Training water user groups and associations",
+        "Social Contract on Water workshops with village leaders",
+        "Rainwater harvesting and small night-storage ponds",
+        "Community check dams that slow water in gullies",
+        "Water, sanitation and hygiene training in communities and schools"
+      ],
+      "body": [
+        { "p": "Integrated Water Resource Management (IWRM) is the core of IRTECO’s work. It means planning water for people, crops, livestock and nature together, with the people who use it making the decisions." },
+        { "h": "The Social Contract on Water" },
+        { "p": "Pipes and canals last when the people around them agree how to use and pay for the water. We help village leaders and water user associations write down shared rules, settle responsibilities and hold each other to them." },
+        { "h": "Storing water for the day" },
+        { "p": "Many streams are too small to irrigate from directly. A small pond, built with earth, mud and stone or with masonry, fills overnight so that a larger flow is ready for the fields in the morning." }
+      ]
+    },
+    {
+      "title": "Agroecology and soil health",
+      "slug": "agroecology-soil-health",
+      "summary": "Farmers rebuild tired soil and control pests with materials they already have.",
+      "photo": { "photo": "drip-rows", "alt": "Long rows of young crops with drip lines running between them" },
+      "activities": [
+        "Terracing, contour planting and cut-off drains",
+        "Compost, farmyard manure, mulch and cover crops",
+        "Agroforestry with multipurpose trees",
+        "Integrated pest management using local plants",
+        "System of Rice Intensification skills"
+      ],
+      "body": [
+        { "p": "Healthy soil holds water, feeds crops and lowers the cost of farming. Our field training covers the whole season, from land preparation and planting to harvest, storage and marketing." },
+        { "h": "Pest control without hazardous chemicals" },
+        { "p": "IRTECO has documented and practised biological control with locally available materials, including neem, Tephrosia, Tithonia, Crotalaria and cow urine. Farmers learn to prepare and use them safely." },
+        { "h": "Holding soil in place" },
+        { "p": "Terraces, contour lines, check dams and cover crops slow the runoff that carries topsoil away. Mulch keeps moisture in the ground and later breaks down into organic matter." }
+      ]
+    },
+    {
+      "title": "Biodiversity and conservation",
+      "slug": "biodiversity-conservation",
+      "summary": "Communities protect threatened species and restore the ecosystems around their farms.",
+      "photo": { "photo": "tree-nursery", "alt": "Rows of young seedlings growing in black pots in a tree nursery" },
+      "activities": [
+        "Community-based conservation training",
+        "Village nurseries for endangered species",
+        "Catchment management from tail to mouth",
+        "Recording recovered keystone species"
+      ],
+      "body": [
+        { "p": "Farms depend on what surrounds them: trees that hold the catchment together, insects that pollinate crops and wild plants that people eat and use. This programme puts communities in charge of restoring them." },
+        { "h": "Community nurseries" },
+        { "p": "We support villages to set up their own nurseries for endangered species, so seedlings are raised, planted and cared for locally." },
+        { "h": "Working with government" },
+        { "p": "Village plans are developed with local government officials and extension staff, so that conservation continues after a project ends." }
+      ]
+    },
+    {
+      "title": "Toxics-free communities",
+      "slug": "toxics-free-communities",
+      "summary": "We research harmful chemicals and plastics and campaign for safer products and work.",
+      "photo": { "photo": "gaia-network", "alt": "Five people from the GAIA network standing together at an international meeting" },
+      "activities": [
+        "Research on chemicals in plastic products",
+        "Protecting children in schools from pests and pesticides",
+        "Campaigning for a strong global plastics treaty",
+        "Support for waste pickers and recycling groups"
+      ],
+      "body": [
+        { "p": "Chemicals in plastics, pesticides and waste reach people through food, water and work. Children and waste workers are among the most exposed." },
+        { "h": "Evidence first" },
+        { "p": "With the International Pollutants Elimination Network (IPEN), IRTECO studied products sold in Tanzania that contain BPA. We have also worked on inventories of persistent organic pollutants." },
+        { "h": "Speaking up together" },
+        { "p": "As a member of IPEN and the Global Alliance for Incinerator Alternatives (GAIA), we bring Tanzanian experience to national and international talks on chemicals and plastic waste." }
+      ]
+    },
+    {
+      "title": "Youth, food and livelihoods",
+      "slug": "youth-food-livelihoods",
+      "summary": "Young people and women turn good, clean and fair food into skills and income.",
+      "photo": { "photo": "slow-food-products", "alt": "A Slow Food group holds up packaged local food products in front of a Slow Food banner" },
+      "activities": [
+        "Slow Food gardens in primary and secondary schools",
+        "Processing and value addition groups",
+        "Business plans and strategic plans",
+        "Market research and links to buyers",
+        "Farm management advice"
+      ],
+      "body": [
+        { "p": "Growing more is only useful if it leads to better food and better income. We work with youth and women’s groups on what happens after the harvest: processing, packaging, planning and selling." },
+        { "h": "Learning in school gardens" },
+        { "p": "Through Slow Food, pupils in selected primary and secondary schools grow food, learn about local plants and take those skills home." },
+        { "h": "Working in clusters" },
+        { "p": "Farmers organise in clusters that cover production, processing, marketing and policy. The PROVAMP approach links small farmers with medium and large-scale ones, so groups can reach markets they could not reach alone." }
+      ]
+    }
+  ],
+  "project": [
+    {
+      "title": "Break Free from Plastic youth campaign for INC-4",
+      "slug": "bffp-youth-inc-4-campaign",
+      "category": "Plastics and waste",
+      "year": 2024,
+      "status": "Completed",
+      "location": "Tanzania",
+      "description": "IRTECO led the Break Free from Plastic youth campaign in Tanzania. We took part in a social media campaign and met officials from the Vice President’s Office to ask for government commitment to a plastics treaty, zero waste and better working conditions for waste pickers."
+    },
+    {
+      "title": "Free children from BPA’s toxic legacy",
+      "slug": "free-children-from-bpas-toxic-legacy",
+      "category": "Toxic chemicals",
+      "year": 2021,
+      "status": "Completed",
+      "location": "Morogoro",
+      "description": "Children take in more BPA than adults because they eat more for their body weight, put objects in their mouths and use more plastic. With IPEN, IRTECO researched products sold in Tanzania that contain BPA. Read the findings in the [IPEN report](https://ipen.org/documents/call-action-free-children-bpas-toxic-legacy)."
+    },
+    {
+      "title": "Covid-19 support for waste workers and community groups",
+      "slug": "covid-19-support",
+      "category": "Community support",
+      "year": 2020,
+      "status": "Completed",
+      "location": "Morogoro",
+      "description": "The project met urgent needs caused by the pandemic. It reached 92 people directly and more than 350 indirectly through eight groups, including Ukwele, KIUM and Mbuyuni waste cleaners, Farid Plastics recyclers, Care Youth Foundation and ACASAH spice and sanitiser producers."
+    }
+  ],
+  "blogPost": [
+    {
+      "title": "Nine ways to protect soil and keep water in the field",
+      "slug": "protect-soil-keep-water-in-field",
+      "category": "Farming guide",
+      "publishedDate": "2026-12-30",
+      "author": "IRTECO",
+      "excerpt": "Practical soil fertility and water conservation methods from IRTECO’s farmer training, using tools and materials found on most farms.",
+      "coverImage": { "photo": "mulched-tree", "alt": "A young tree protected by a stick fence, with thick mulch spread around its base" },
+      "body": [
+        { "p": "IRTECO’s trainers estimate that soil conservation and management account for about 60% of crop yield. These are the methods we teach farmer groups." },
+        { "h": "Feed the soil" },
+        { "ul": ["Apply farmyard manure: one 20-litre container for each plant.", "Mulch around plants. Mulch keeps moisture in, slows evaporation and later adds organic matter. It matters most in coffee.", "Plant cover crops and legumes, and rotate crops, to keep soil in place and return nutrients."] },
+        { "h": "Slow the water down" },
+        { "ul": ["Build terraces and plant along the contour.", "Harvest rainwater. Ask a promoter farmer in your area to help lay out the structures.", "Improve drainage with proper tillage, and dig a cut-off drain where runoff is heavy.", "Build community check dams in gullies and waterways to reduce the speed of the water.", "Use barriers to stop water currents and hold surface soil."] },
+        { "h": "Plant trees" },
+        { "ul": ["Plant multipurpose trees at proper spacing. They recycle nutrients and give light shade to coffee."] }
+      ]
+    },
+    {
+      "title": "IRTECO WASH report to Non-State Actors Tanzania",
+      "slug": "irteco-wash-report-to-non-state-actor-tanzania",
+      "category": "Report",
+      "publishedDate": "2017-07-03",
+      "author": "Mwadhini O. Myanza",
+      "excerpt": "IRTECO’s answers on regulation and the human rights to water and sanitation in Tanzania.",
+      "coverImage": { "photo": "storage-pond", "alt": "An earth-walled storage pond full of water" },
+      "body": [
+        { "h": "Role and responsibilities in the water and sanitation sector" },
+        { "p": "IRTECO works to improve water supply and sanitation through training. It supports communities with gravity water supply schemes, boreholes, improved pit latrines and rainwater harvesting for homes and livestock, and helps set up health clubs in primary schools. Its main approach is to establish and strengthen water user groups and village health promoters." },
+        { "h": "A model for stronger compliance" },
+        { "p": "The Social Contract on Water model gives all key stakeholders a part in water and sanitation. It strengthens water user groups to build, maintain and manage their schemes, including on-site training of local masons chosen from the groups." }
+      ]
+    }
+  ],
+  "teamMember": [
+    { "name": "Mwadhini Myanza", "role": "Executive Director", "bio": "Leads IRTECO’s strategic direction and organizational development.", "photo": { "photo": "mwadhini-myanza", "alt": "Portrait of Mwadhini Myanza" } },
+    { "name": "Omary Ally", "role": "Technical Director", "bio": "Oversees technical programmes and field operations across Tanzania.", "photo": { "photo": "omary-ally", "alt": "Portrait of Omary Ally" } }
+  ],
+  "network": [
+    { "name": "International Pollutants Elimination Network (IPEN)", "description": "Working for a toxics-free future", "website": "https://ipen.org" },
+    { "name": "Global Alliance for Incinerator Alternatives (GAIA)", "description": "Zero waste and alternatives to burning", "website": "https://www.no-burn.org" },
+    { "name": "Slow Food", "description": "Defending biological and cultural diversity", "website": "https://www.slowfood.com" },
+    { "name": "AGENDA for Environment and Responsible Development", "description": "Sound chemical and waste management", "website": "" },
+    { "name": "Tanzania Organic Agriculture Movement (TOAM)", "description": "Organic farming in Tanzania", "website": "" },
+    { "name": "Butterfly Effect NGO Coalition", "description": "Local solutions for water and sanitation", "website": "" }
+  ],
+  "supportNeed": [
+    { "title": "Conservation data and knowledge training", "who": "180 participants, 2 days", "amountEur": 12000 },
+    { "title": "Biodiversity and ecosystem conservation training", "who": "200 farmers and 12 government officials, 4 days", "amountEur": 17500 },
+    { "title": "Integrated pest management training and plan", "who": "9 groups of 25 members and 6 extension officers, 3 days", "amountEur": 9200 },
+    { "title": "Social Contract on Water training", "who": "15 village leaders and 45 members of 3 water user associations, 2 days", "amountEur": 25000 },
+    { "title": "Catchment management workshops", "who": "45 village leaders and 15 staff, 2 days", "amountEur": 7500 },
+    { "title": "Community nurseries for endangered species", "who": "24 people in 3 villages, 3 days", "amountEur": 10000 },
+    { "title": "Monitoring, evaluation and learning", "who": "Throughout the project, with interim and final evaluations", "amountEur": 8400 }
+  ],
+  "publication": [
+    { "title": "IRTECO brochure 2026", "description": "Who we are, our objectives and activities for 2026", "year": 2026, "file": "/files/irteco-brochure-2026.pdf" },
+    { "title": "BPA in plastic products: a call to action", "description": "Joint IPEN report covering Tanzania and seven other countries", "year": 2022, "link": "https://ipen.org/documents/call-action-free-children-bpas-toxic-legacy" }
+  ]
+}
